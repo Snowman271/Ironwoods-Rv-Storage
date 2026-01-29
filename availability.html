@@ -1,17 +1,22 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <!-- =====================================================
+       DOCUMENT HEAD
+  ====================================================== -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>Availability | Ironwoods RV Storage</title>
-  <meta name="description" content="View current RV and trailer storage availability at Ironwoods RV Storage." />
+  <meta name="description" content="View current RV and trailer storage availability at Ironwoods RV Storage.">
 
-  <!-- Bootstrap CSS -->
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-  >
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
   <!-- Site CSS -->
   <link rel="stylesheet" href="css/style.css">
@@ -19,293 +24,432 @@
 
 <body>
 
-<!-- =====================================================
-     NAV / HEADER (MATCH HOME)
-===================================================== -->
-<header class="site-header">
-  <nav class="navbar navbar-expand-lg bg-white border-bottom hv-navbar">
-    <div class="container">
+  <!-- =====================================================
+       HEADER / NAV (MATCH HOME)
+  ====================================================== -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg bg-white border-bottom hv-navbar">
+      <div class="container">
 
-      <a class="navbar-brand hv-brand" href="index.html">
-        <span class="hv-logo" aria-label="Ironwoods RV Storage Logo"></span>
+        <!-- Brand -->
+        <a class="navbar-brand hv-brand" href="index.html">
+          <span class="hv-logo" aria-label="Ironwoods RV Storage Logo"></span>
 
-        <span class="hv-brand-text">
-          <span class="hv-brand-name">Ironwoods RV Storage</span>
-          <span class="hv-brand-tagline">Secure RV & Trailer Storage</span>
-        </span>
-      </a>
-
-      <button
-        class="navbar-toggler"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#mainNav"
-        aria-controls="mainNav"
-        aria-expanded="false"
-        aria-label="Toggle navigation"
-      >
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <div class="collapse navbar-collapse" id="mainNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-          <li class="nav-item">
-            <a class="nav-link" href="index.html">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link active" href="availability.html">Availability</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="about.html">About</a>
-          </li>
-          <li class="nav-item ms-lg-2">
-            <a class="btn btn-primary px-4" href="#reserve">Reserve</a>
-          </li>
-        </ul>
-      </div>
-
-    </div>
-  </nav>
-</header>
-
-<main>
-
-<!-- =====================================================
-     PAGE HEADER
-===================================================== -->
-<header class="page-header">
-  <div class="container hv-container">
-    <div class="row g-3 align-items-end">
-      <div class="col-lg-8">
-        <h1 class="display-6 fw-bold mb-2">Availability</h1>
-        <p class="text-muted mb-0">
-          Browse current RV and trailer storage options. Availability updates frequently.
-        </p>
-      </div>
-    </div>
-  </div>
-</header>
-
-<!-- =====================================================
-     FILTERS + UNITS
-===================================================== -->
-<section class="section">
-  <div class="container hv-container">
-
-    <!-- Filters -->
-    <div class="av-card mb-4">
-      <div class="p-4">
-        <h2 class="h5 fw-bold mb-3">Filter availability</h2>
-
-        <form class="row g-3">
-          <div class="col-md-4">
-            <label class="form-label">Vehicle Length</label>
-            <select class="form-select">
-              <option>Any</option>
-              <option>Under 25 ft</option>
-              <option>25–35 ft</option>
-              <option>35–45 ft</option>
-              <option>Over 45 ft</option>
-            </select>
-          </div>
-
-          <div class="col-md-4">
-            <label class="form-label">Storage Type</label>
-            <select class="form-select">
-              <option>Any</option>
-              <option>Uncovered</option>
-              <option>Covered</option>
-              <option>Enclosed</option>
-            </select>
-          </div>
-
-          <div class="col-md-4">
-            <label class="form-label">Access</label>
-            <select class="form-select">
-              <option>Any</option>
-              <option>24/7 Access</option>
-              <option>Office Hours</option>
-            </select>
-          </div>
-        </form>
-      </div>
-    </div>
-
-    <!-- Units -->
-    <div class="row g-4">
-
-      <div class="col-md-6 col-lg-4">
-        <div class="unit-card">
-          <div class="unit-card-head">
-            <span class="badge bg-success-subtle text-success border">Available</span>
-            <span class="badge bg-light text-dark border">Uncovered</span>
-          </div>
-          <h3 class="h5 fw-bold mb-1">Up to 25 ft</h3>
-          <p class="text-muted mb-3">Ideal for smaller RVs, trailers, and boats.</p>
-          <ul class="list-unstyled small mb-3">
-            <li>• Wide lane access</li>
-            <li>• Gated entry</li>
-            <li>• Month-to-month</li>
-          </ul>
-          <div class="mt-auto d-flex justify-content-between align-items-center">
-            <div>
-              <div class="small text-muted">Starting at</div>
-              <div class="h5 mb-0">$89<span class="small text-muted">/mo</span></div>
-            </div>
-            <a href="#reserve" class="btn btn-primary btn-sm">Request</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-6 col-lg-4">
-        <div class="unit-card">
-          <div class="unit-card-head">
-            <span class="badge bg-warning-subtle text-warning border">Limited</span>
-            <span class="badge bg-light text-dark border">Covered</span>
-          </div>
-          <h3 class="h5 fw-bold mb-1">25–35 ft</h3>
-          <p class="text-muted mb-3">Shaded storage for mid-size RVs.</p>
-          <ul class="list-unstyled small mb-3">
-            <li>• Covered canopy</li>
-            <li>• Camera monitoring</li>
-            <li>• Easy backing</li>
-          </ul>
-          <div class="mt-auto d-flex justify-content-between align-items-center">
-            <div>
-              <div class="small text-muted">Starting at</div>
-              <div class="h5 mb-0">$149<span class="small text-muted">/mo</span></div>
-            </div>
-            <a href="#reserve" class="btn btn-primary btn-sm">Request</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-6 col-lg-4">
-        <div class="unit-card">
-          <div class="unit-card-head">
-            <span class="badge bg-danger-subtle text-danger border">Waitlist</span>
-            <span class="badge bg-light text-dark border">Enclosed</span>
-          </div>
-          <h3 class="h5 fw-bold mb-1">Enclosed (up to 40 ft)</h3>
-          <p class="text-muted mb-3">Maximum protection for premium rigs.</p>
-          <ul class="list-unstyled small mb-3">
-            <li>• Fully enclosed</li>
-            <li>• Enhanced security</li>
-            <li>• Limited availability</li>
-          </ul>
-          <div class="mt-auto d-flex justify-content-between align-items-center">
-            <div>
-              <div class="small text-muted">Starting at</div>
-              <div class="h5 mb-0">$299<span class="small text-muted">/mo</span></div>
-            </div>
-            <a href="#reserve" class="btn btn-outline-primary btn-sm">Join Waitlist</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- =====================================================
-     RESERVATION
-===================================================== -->
-<section id="reserve" class="section section-alt">
-  <div class="container hv-container">
-    <div class="row g-4">
-      <div class="col-lg-6">
-        <h2 class="fw-bold mb-2">Request a reservation</h2>
-        <p class="text-muted">
-          Submit your details and we’ll confirm availability shortly.
-        </p>
-
-        <div class="callout mt-4">
-          <ol class="mb-0 text-muted">
-            <li>We review your request</li>
-            <li>Confirm availability</li>
-            <li>Send move-in details</li>
-          </ol>
-        </div>
-      </div>
-
-      <div class="col-lg-6">
-        <div class="av-card">
-          <div class="p-4">
-            <form class="row g-3">
-              <div class="col-md-6">
-                <label class="form-label">Full Name</label>
-                <input class="form-control" required>
-              </div>
-              <div class="col-md-6">
-                <label class="form-label">Phone</label>
-                <input class="form-control" required>
-              </div>
-              <div class="col-12">
-                <label class="form-label">Email</label>
-                <input type="email" class="form-control" required>
-              </div>
-              <div class="col-12">
-                <button class="btn btn-primary w-100">Send Request</button>
-              </div>
-            </form>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-</main>
-
-<!-- =====================================================
-     FOOTER (MATCH HOME)
-===================================================== -->
-<footer class="footer footer--pro">
-  <div class="container hv-container py-5">
-
-    <div class="row align-items-start">
-      <div class="col-lg-4">
-        <div class="footer-heading">Quick Links</div>
-        <ul class="footer-list">
-          <li><a class="footer-link" href="index.html">Home</a></li>
-          <li><a class="footer-link" href="availability.html">Availability</a></li>
-          <li><a class="footer-link" href="about.html">About</a></li>
-        </ul>
-      </div>
-
-      <div class="col-lg-4 text-center footer-center">
-        <a href="index.html" class="footer-logo-link">
-          <div class="footer-logo"></div>
+          <span class="hv-brand-text">
+            <span class="hv-brand-name">Ironwoods RV Storage</span>
+            <span class="hv-brand-tagline">Secure RV & Trailer Storage</span>
+          </span>
         </a>
-        <div class="footer-name mt-2">Ironwoods RV Storage</div>
-        <div class="footer-sub mt-1">Secure RV & Trailer Storage</div>
+
+        <!-- Mobile toggle -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Nav links -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="availability.html">Availability</a>
+            </li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-primary px-4" href="#reserve">Reserve</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- =====================================================
+       MAIN
+  ====================================================== -->
+  <main>
+
+    <!-- =====================================================
+         PAGE HEADER
+    ====================================================== -->
+    <header class="page-header page-header--center">
+      <div class="container hv-container">
+        <div class="page-header-inner">
+          <h1 class="page-title mb-2">Availability</h1>
+          <p class="page-sub text-muted mb-0">
+            Uncovered desert storage for RVs and trailers. Availability updates frequently.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================================
+         AVAILABLE STORAGE OPTIONS
+    ====================================================== -->
+    <section class="section">
+      <div class="container hv-container">
+
+        <div class="row g-4 unit-grid reveal">
+
+          <!-- Up to 25 ft -->
+          <div class="col-md-6 col-lg-4">
+            <div class="unit-card">
+              <div class="unit-card-head">
+                <span class="badge bg-success-subtle text-success border">Available</span>
+                <span class="badge bg-light text-dark border">Uncovered</span>
+              </div>
+              <h3 class="h5 fw-bold mb-1">Up to 25 ft</h3>
+              <p class="text-muted mb-3">Ideal for small RVs, campers, and utility trailers.</p>
+              <ul class="list-unstyled small mb-3">
+                <li>• Wide desert lanes</li>
+                <li>• Easy backing</li>
+                <li>• Month-to-month</li>
+              </ul>
+
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <div>
+                  <div class="small text-muted">Starting at</div>
+                  <div class="h5 mb-0">$89<span class="small text-muted">/mo</span></div>
+                </div>
+                <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="up-to-25">
+                  Request
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 25–35 ft -->
+          <div class="col-md-6 col-lg-4">
+            <div class="unit-card">
+              <div class="unit-card-head">
+                <span class="badge bg-success-subtle text-success border">Available</span>
+                <span class="badge bg-light text-dark border">Uncovered</span>
+              </div>
+              <h3 class="h5 fw-bold mb-1">25–35 ft</h3>
+              <p class="text-muted mb-3">Perfect for travel trailers and mid-size motorhomes.</p>
+              <ul class="list-unstyled small mb-3">
+                <li>• Extra-wide turns</li>
+                <li>• Clear sightlines</li>
+                <li>• Easy pull-in access</li>
+              </ul>
+
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <div>
+                  <div class="small text-muted">Starting at</div>
+                  <div class="h5 mb-0">$129<span class="small text-muted">/mo</span></div>
+                </div>
+                <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="25-35">
+                  Request
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 35–45 ft -->
+          <div class="col-md-6 col-lg-4">
+            <div class="unit-card">
+              <div class="unit-card-head">
+                <span class="badge bg-warning-subtle text-warning border">Limited</span>
+                <span class="badge bg-light text-dark border">Uncovered</span>
+              </div>
+              <h3 class="h5 fw-bold mb-1">35–45 ft</h3>
+              <p class="text-muted mb-3">Designed for Class A motorhomes and large trailers.</p>
+              <ul class="list-unstyled small mb-3">
+                <li>• Pull-through layout</li>
+                <li>• Extra-wide spacing</li>
+                <li>• Easy maneuvering</li>
+              </ul>
+
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <div>
+                  <div class="small text-muted">Starting at</div>
+                  <div class="h5 mb-0">$169<span class="small text-muted">/mo</span></div>
+                </div>
+                <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="35-45">
+                  Request
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 45+ ft -->
+          <div class="col-md-6 col-lg-4">
+            <div class="unit-card">
+              <div class="unit-card-head">
+                <span class="badge bg-warning-subtle text-warning border">Limited</span>
+                <span class="badge bg-light text-dark border">Uncovered</span>
+              </div>
+              <h3 class="h5 fw-bold mb-1">45+ ft</h3>
+              <p class="text-muted mb-3">Oversized motorhomes and long fifth wheels.</p>
+              <ul class="list-unstyled small mb-3">
+                <li>• Oversize lanes</li>
+                <li>• No tight turns</li>
+                <li>• Dedicated spacing</li>
+              </ul>
+
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <div>
+                  <div class="small text-muted">Starting at</div>
+                  <div class="h5 mb-0">$199<span class="small text-muted">/mo</span></div>
+                </div>
+                <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="45-plus">
+                  Request
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Travel Trailers -->
+          <div class="col-md-6 col-lg-4">
+            <div class="unit-card">
+              <div class="unit-card-head">
+                <span class="badge bg-success-subtle text-success border">Available</span>
+                <span class="badge bg-light text-dark border">Uncovered</span>
+              </div>
+              <h3 class="h5 fw-bold mb-1">Travel Trailers</h3>
+              <p class="text-muted mb-3">Standard trailer storage with easy access.</p>
+              <ul class="list-unstyled small mb-3">
+                <li>• Level desert ground</li>
+                <li>• Clear spacing</li>
+                <li>• Month-to-month</li>
+              </ul>
+
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <div>
+                  <div class="small text-muted">Starting at</div>
+                  <div class="h5 mb-0">$99<span class="small text-muted">/mo</span></div>
+                </div>
+                <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="25-35">
+                  Request
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Fleet Storage -->
+          <div class="col-md-6 col-lg-4">
+            <div class="unit-card">
+              <div class="unit-card-head">
+                <span class="badge bg-warning-subtle text-warning border">Limited</span>
+                <span class="badge bg-light text-dark border">Fleet</span>
+              </div>
+              <h3 class="h5 fw-bold mb-1">Fleet Storage</h3>
+              <p class="text-muted mb-3">Multiple vehicles for businesses and contractors.</p>
+              <ul class="list-unstyled small mb-3">
+                <li>• Volume-friendly layout</li>
+                <li>• Dedicated areas</li>
+                <li>• Simple billing</li>
+              </ul>
+
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <div>
+                  <div class="small text-muted">Starting at</div>
+                  <div class="h5 mb-0">$69<span class="small text-muted">/spot</span></div>
+                </div>
+                <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="25-35">
+                  Request
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================
+         REQUEST A SPOT
+    ====================================================== -->
+    <section id="reserve" class="section request-spot">
+      <div class="container hv-container">
+        <div class="row g-4 align-items-start">
+
+          <!-- LEFT: Steps -->
+          <div class="col-lg-6">
+            <p class="section-kicker mb-2">Request a spot</p>
+            <h2 class="fw-bold mb-3">Tell us what you’re storing.</h2>
+            <p class="text-muted mb-4">
+              Uncovered storage availability changes quickly. Send a request and we’ll confirm the best option
+              for your RV or trailer.
+            </p>
+
+            <div class="spot-steps">
+              <div class="spot-step">
+                <div class="spot-step-num">1</div>
+                <div>
+                  <div class="fw-semibold">Send your details</div>
+                  <div class="text-muted">Size, type, and ideal move-in date.</div>
+                </div>
+              </div>
+
+              <div class="spot-step">
+                <div class="spot-step-num">2</div>
+                <div>
+                  <div class="fw-semibold">We confirm availability</div>
+                  <div class="text-muted">We’ll match you with the best space.</div>
+                </div>
+              </div>
+
+              <div class="spot-step">
+                <div class="spot-step-num">3</div>
+                <div>
+                  <div class="fw-semibold">Move in easily</div>
+                  <div class="text-muted">Clear instructions and simple setup.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="spot-direct mt-4">
+              <div class="text-muted">Prefer to call?</div>
+              <a class="spot-phone" href="tel:15550123456">(555) 012-3456</a>
+            </div>
+          </div>
+
+          <!-- RIGHT: Form -->
+          <div class="col-lg-6">
+            <div class="spot-card">
+              <div class="spot-card-body">
+                <h3 class="h5 fw-bold mb-1">Request a Spot</h3>
+                <p class="text-muted mb-4">We’ll respond as soon as possible.</p>
+
+                <form class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="spotName">Full Name</label>
+                    <input id="spotName" name="name" class="form-control" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="spotPhone">Phone</label>
+                    <input id="spotPhone" name="phone" class="form-control" required>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label" for="spotEmail">Email (optional)</label>
+                    <input id="spotEmail" name="email" type="email" class="form-control">
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="spotType">Vehicle Type</label>
+                    <input
+                      id="spotType"
+                      name="type"
+                      type="text"
+                      class="form-control"
+                      placeholder="RV, trailer, etc."
+                      required
+                    >
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="spotLength">Approx Length</label>
+                    <select class="form-select" id="spotLength" name="length" required>
+                      <option value="" selected disabled>Select one</option>
+                      <option value="up-to-25">Up to 25 ft</option>
+                      <option value="25-35">25–35 ft</option>
+                      <option value="35-45">35–45 ft</option>
+                      <option value="45-plus">45+ ft</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label" for="spotNotes">Notes (optional)</label>
+                    <textarea
+                      id="spotNotes"
+                      name="notes"
+                      class="form-control"
+                      rows="3"
+                      placeholder="Any special needs, timing, or questions"
+                    ></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <button class="btn btn-primary w-100 py-2" type="submit">Send Request</button>
+                    <p class="small text-muted mb-0 mt-2">
+                      This is a request form — we’ll confirm availability before move-in.
+                    </p>
+                  </div>
+                </form>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================
+       FOOTER (MATCH HOME)
+  ====================================================== -->
+  <footer class="footer footer--pro">
+    <div class="container hv-container py-5">
+
+      <div class="row align-items-start">
+
+        <!-- LEFT: Quick Links -->
+        <div class="col-lg-4">
+          <div class="footer-heading">Quick Links</div>
+          <ul class="footer-list">
+            <li><a class="footer-link" href="index.html">Home</a></li>
+            <li><a class="footer-link" href="availability.html">Availability</a></li>
+            <li><a class="footer-link" href="index.html#about">About</a></li>
+          </ul>
+        </div>
+
+        <!-- CENTER: Brand -->
+        <div class="col-lg-4 text-center footer-center">
+          <a href="index.html" class="footer-logo-link" aria-label="Ironwoods RV Storage Home">
+            <div class="footer-logo"></div>
+          </a>
+          <div class="footer-name mt-2">Ironwoods RV Storage</div>
+          <div class="footer-sub mt-1">Secure RV & Trailer Storage</div>
+        </div>
+
+        <!-- RIGHT: Contact -->
+        <div class="col-lg-4 text-lg-end">
+          <div class="footer-heading">Contact</div>
+          <ul class="footer-list">
+            <li><a class="footer-link" href="tel:15550123456">(555) 012-3456</a></li>
+            <li><a class="footer-link" href="mailto:info@ironwoodsrvstorage.com">info@ironwoodsrvstorage.com</a></li>
+            <li><span class="footer-muted">Mon–Sat 9am–6pm</span></li>
+          </ul>
+        </div>
+
       </div>
 
-      <div class="col-lg-4 text-lg-end">
-        <div class="footer-heading">Contact</div>
-        <ul class="footer-list">
-          <li><a class="footer-link" href="tel:15550123456">(555) 012-3456</a></li>
-          <li><a class="footer-link" href="mailto:info@ironwoodsrvstorage.com">info@ironwoodsrvstorage.com</a></li>
-          <li><span class="footer-muted">Mon–Sat 9am–6pm</span></li>
-        </ul>
+      <hr class="footer-divider my-4">
+
+      <div class="d-flex justify-content-center">
+        <div class="footer-muted">© <span id="year"></span> Ironwoods RV Storage</div>
       </div>
+
     </div>
+  </footer>
 
-    <hr class="footer-divider my-4">
+  <!-- =====================================================
+       SCRIPTS
+  ====================================================== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/request-spot.js"></script>
+  <script src="js/availability-link.js"></script>
 
-    <div class="d-flex justify-content-center">
-      <div class="footer-muted">© <span id="year"></span> Ironwoods RV Storage</div>
-    </div>
-
-  </div>
-</footer>
-
-<!-- Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
+  <!-- Footer year -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 
 </body>
 </html>

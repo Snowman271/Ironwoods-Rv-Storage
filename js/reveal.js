@@ -1,6 +1,7 @@
 // =====================================================
 // Reveal on Scroll + Fix refresh "smooth scroll" travel
 // =====================================================
+document.documentElement.classList.add("js");
 (function () {
   // Prevent smooth scroll from affecting refresh scroll restoration
   document.documentElement.style.scrollBehavior = "auto";
