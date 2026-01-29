@@ -1,33 +1,474 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Your site description here">
-  <title>My Website</title>
-  <link rel="stylesheet" href="css/style.css" />
+  <!-- =====================================================
+       DOCUMENT HEAD
+  ====================================================== -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Ironwoods RV Storage</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Site CSS (CORRECT PATH) -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-  <header>
-    <nav>
-      <h1>My Website</h1>
-      <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+
+ <!-- =====================================================
+     NAV / HEADER
+===================================================== -->
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg bg-white border-bottom hv-navbar">
+    <div class="container">
+
+      <!-- Brand -->
+      <a class="navbar-brand hv-brand" href="index.html">
+        <span class="hv-logo" aria-label="Ironwoods RV Storage Logo"></span>
+
+        <span class="hv-brand-text">
+          <span class="hv-brand-name">Ironwoods RV Storage</span>
+          <span class="hv-brand-tagline">Secure RV & Trailer Storage</span>
+        </span>
+      </a>
+
+      <!-- Toggler -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="availability.html">Availability</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary px-4" href="availability.html#reserve">
+              Reserve
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
 
   <main>
-    <h2>Welcome!</h2>
-    <p>This is a starter template.</p>
-  </main>
 
-  <footer>
-    <p>&copy; 2025 My Website</p>
-  </footer>
+  <!-- =======================
+       HERO
+  ======================== -->
+  <section class="hero hero-shell py-5">
+    <div class="container hv-container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7 hero-animate">
+          <p class="hero-kicker mb-3">Desert Secure • Wide Access • Easy Parking</p>
 
-  <script src="js/script.js"></script>
+          <h1 class="display-5 fw-bold mb-3">
+            RV & Trailer Storage
+            <span class="d-block text-accent">Built for the Desert</span>
+          </h1>
+
+          <p class="lead text-muted mb-4">
+            Ironwoods keeps your RV or trailer protected with a clean facility, secure entry,
+            and wide lanes that make parking easy.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3">
+            <a class="btn btn-primary btn-lg px-4" href="availability.html">Check Availability</a>
+            <a class="btn btn-outline-primary btn-lg px-4" href="#about">What We’re About</a>
+          </div>
+
+          <div class="hero-badges mt-4">
+            <span class="hero-badge">Gated access</span>
+            <span class="hero-badge">Trailer-friendly lanes</span>
+            <span class="hero-badge">Clean desert-ready grounds</span>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="panel card border-0">
+            <div class="card-body p-4 p-lg-5">
+              <h2 class="h5 fw-bold mb-1">Quick Estimate</h2>
+              <p class="text-muted mb-4">Get a fast starter estimate (demo form).</p>
+
+              <form class="row g-3">
+                <div class="col-12">
+                  <label class="form-label">Length</label>
+                  <select class="form-select">
+                    <option>Under 25 ft</option>
+                    <option>25–35 ft</option>
+                    <option>35–45 ft</option>
+                    <option>Over 45 ft</option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label">Type</label>
+                  <select class="form-select">
+                    <option>RV / Motorhome</option>
+                    <option>Travel Trailer</option>
+                    <option>Fifth Wheel</option>
+                    <option>Utility Trailer</option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <button class="btn btn-primary w-100 py-2" type="button">Get Estimate</button>
+                  <p class="small text-muted mb-0 mt-3">
+                    Prefer to talk? <a class="link-underline link-underline-opacity-0" href="tel:15550123456">(555) 012-3456</a>
+                  </p>
+                </div>
+              </form>
+
+              <div class="mini-grid mt-4">
+                <div class="mini-tile">
+                  <div class="mini-label">Office</div>
+                  <div class="mini-value">Mon–Sat 9–6</div>
+                </div>
+                <div class="mini-tile">
+                  <div class="mini-label">Access</div>
+                  <div class="mini-value">Ask about 24/7</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<!-- =======================
+     FULL-WIDTH BANNER
+======================== -->
+<section class="banner-strip">
+  <img
+    src="Images/placeholder.jpg"
+    alt="Ironwoods RV Storage facility"
+  />
+</section>
+
+
+
+<!-- =======================
+     TRUST BAR (UPDATED POINTS)
+======================== -->
+<section class="py-4">
+  <div class="container hv-container">
+    <div class="trustbar trustbar--simple reveal">
+
+      <div class="trust-item">
+        <div class="trust-title">Easy access</div>
+        <div class="trust-sub">Simple entry and exit for trailers and RVs</div>
+      </div>
+
+      <div class="trust-item">
+        <div class="trust-title">Roadside location</div>
+        <div class="trust-sub">Convenient access right off the main road</div>
+      </div>
+
+      <div class="trust-item">
+        <div class="trust-title">Wide lanes</div>
+        <div class="trust-sub">Designed for towing and easy backing</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- =======================
+     ABOUT (UPDATED ALIGNMENT)
+======================== -->
+<section id="about" class="py-5 reveal">
+  <div class="container hv-container">
+    <div class="row align-items-start g-5">
+      <div class="col-lg-6">
+        <p class="section-kicker mb-2">What we’re about</p>
+        <h2 class="fw-bold mb-3">A straightforward place to store your rig.</h2>
+        <p class="text-muted mb-4">
+          Ironwoods RV Storage is built for owners who want simple, secure storage without the hassle.
+          Our layout prioritizes wide turns, clear sightlines, and a clean property—so your next trip starts smoothly.
+        </p>
+
+<div class="about-points">
+  <div class="about-point">
+    <div class="about-dot"></div>
+    <div>
+      <div class="fw-semibold">Security-first</div>
+      <div class="text-muted">Gated entry and facility monitoring.</div>
+    </div>
+  </div>
+
+  <div class="about-point">
+    <div class="about-dot"></div>
+    <div>
+      <div class="fw-semibold">Desert-ready upkeep</div>
+      <div class="text-muted">Clean grounds designed for local conditions.</div>
+    </div>
+  </div>
+
+  <!-- NEW -->
+  <div class="about-point">
+    <div class="about-dot"></div>
+    <div>
+      <div class="fw-semibold">Easy access</div>
+      <div class="text-muted">Simple entry and exit without tight turns.</div>
+    </div>
+  </div>
+</div>
+
+
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a class="btn btn-primary px-4" href="availability.html">View Availability</a>
+          <a class="btn btn-outline-primary px-4" href="about.html">Learn More</a>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN (shifted down to align with H2) -->
+      <div class="col-lg-6 about-right">
+        <div class="grid-cards">
+          <div class="info-card">
+            <div class="feature-top">
+              <div class="feature-icon">🔒</div>
+              <div class="feature-title">Gated Entry</div>
+            </div>
+            <p class="text-muted mb-0">Controlled access for peace of mind.</p>
+          </div>
+
+          <div class="info-card">
+            <div class="feature-top">
+              <div class="feature-icon">🛻</div>
+              <div class="feature-title">Trailer-Friendly</div>
+            </div>
+            <p class="text-muted mb-0">Wide lanes built for towing.</p>
+          </div>
+
+          <div class="info-card">
+            <div class="feature-top">
+              <div class="feature-icon">🌵</div>
+              <div class="feature-title">Desert Built</div>
+            </div>
+            <p class="text-muted mb-0">Designed for heat & dust.</p>
+          </div>
+
+          <div class="info-card">
+            <div class="feature-top">
+              <div class="feature-icon">🧾</div>
+              <div class="feature-title">Simple Billing</div>
+            </div>
+            <p class="text-muted mb-0">Quick setup, easy payments.</p>
+          </div>
+        </div>
+
+        <div class="note-card mt-4">
+          <div class="note-title fw-bold">First-time storing?</div>
+          <p class="text-muted mb-0">
+            We’ll help you pick a spot size and share tips for parking and covering your RV or trailer in desert conditions.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =======================
+     LOCATION & ACCESS
+======================== -->
+<section class="py-5">
+  <div class="container hv-container">
+    <div class="row g-5 align-items-center">
+
+      <!-- Google Map (LEFT) -->
+      <div class="col-lg-6">
+        <div class="ratio ratio-16x9 rounded-4 overflow-hidden border">
+          <iframe
+            src="https://www.google.com/maps?q=4875%20CA-78,%20Borrego%20Springs,%20CA%2092004&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            aria-label="Map showing Ironwoods RV Storage location"
+          ></iframe>
+        </div>
+      </div>
+
+      <!-- Text (RIGHT) -->
+      <div class="col-lg-6">
+        <p class="section-kicker mb-2">Location & Access</p>
+        <h2 class="fw-bold mb-3">Easy to reach. Easy to park.</h2>
+        <p class="text-muted mb-3">
+          Ironwoods RV Storage is conveniently located off CA-78 in Borrego Springs,
+          making access simple for RVs, trailers, and tow vehicles of all sizes.
+        </p>
+        <p class="text-muted mb-4">
+          Our open layout and wide lanes are designed specifically for towing and backing,
+          so you’re not navigating tight residential streets or sharp turns.
+        </p>
+
+        <ul class="list-unstyled text-muted mb-0">
+          <li>• Direct roadside access</li>
+          <li>• Wide turns for trailers and fifth wheels</li>
+          <li>• No low clearances or neighborhood roads</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- =======================
+       FEATURES
+  ======================== -->
+  <section id="features" class="py-5 section-tan">
+    <div class="container hv-container">
+      <div class="row align-items-end g-3 mb-4">
+        <div class="col-lg-8">
+          <p class="section-kicker mb-2">Features</p>
+          <h2 class="fw-bold mb-2">Designed to look good and work better.</h2>
+          <p class="text-muted mb-0">A clean, professional facility that’s easy to use from day one.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-card h-100">
+            <div class="feature-top">
+              <div class="feature-icon">📹</div>
+              <div class="feature-title">Monitoring</div>
+            </div>
+            <p class="text-muted mb-0">Visible deterrence and monitored grounds to help protect your investment.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-card h-100">
+            <div class="feature-top">
+              <div class="feature-icon">🧭</div>
+              <div class="feature-title">Easy Navigation</div>
+            </div>
+            <p class="text-muted mb-0">Wide lanes and clear layout for stress-free towing and backing.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-card h-100">
+            <div class="feature-top">
+              <div class="feature-icon">🧹</div>
+              <div class="feature-title">Clean Grounds</div>
+            </div>
+            <p class="text-muted mb-0">Kept tidy for a professional look that you’ll feel good about.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- =======================
+     CTA (REPLACE SECTION)
+     - black text styling
+     - cleaner, no tan gradient clash
+======================== -->
+<section class="py-5">
+  <div class="container hv-container">
+    <div class="cta cta--clean reveal">
+      <div class="row align-items-center g-3">
+        <div class="col-lg-8">
+          <h2 class="fw-bold mb-1 cta-title">Ready to store your RV or trailer?</h2>
+          <p class="mb-0 cta-sub">Check availability and reserve in minutes.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a class="btn btn-primary btn-lg w-100 w-lg-auto px-4" href="availability.html">
+            Check Availability
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer footer--pro">
+  <div class="container hv-container py-5">
+
+    <div class="row align-items-start">
+      
+      <!-- LEFT: Quick Links -->
+      <div class="col-lg-4">
+        <div class="footer-heading">Quick Links</div>
+        <ul class="footer-list">
+          <li><a class="footer-link" href="index.html">Home</a></li>
+          <li><a class="footer-link" href="availability.html">Availability</a></li>
+          <li><a class="footer-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <!-- CENTER: Brand -->
+      <div class="col-lg-4 text-center footer-center">
+        <a href="index.html" class="footer-logo-link" aria-label="Ironwoods RV Storage Home">
+  <div class="footer-logo"></div>
+</a>
+        <div class="footer-name mt-2">Ironwoods RV Storage</div>
+        <div class="footer-sub mt-1">Secure RV & Trailer Storage</div>
+        <p class="footer-text mt-3">
+          A clean, desert-ready storage facility built for easy towing,
+          wide lanes, and straightforward service.
+        </p>
+      </div>
+
+      <!-- RIGHT: Contact (optional to keep) -->
+      <div class="col-lg-4 text-lg-end">
+        <div class="footer-heading">Contact</div>
+        <ul class="footer-list">
+          <li><a class="footer-link" href="tel:15550123456">(555) 012-3456</a></li>
+          <li><a class="footer-link" href="mailto:info@ironwoodsrvstorage.com">info@ironwoodsrvstorage.com</a></li>
+          <li><span class="footer-muted">Mon–Sat 9am–6pm</span></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <hr class="footer-divider my-4" />
+
+    <div class="d-flex justify-content-center">
+      <div class="footer-muted">© <span id="year"></span> Ironwoods RV Storage</div>
+    </div>
+
+  </div>
+</footer>
+
+
+  <!-- Bootstrap JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
+ <!-- Reveal JS (deferred) -->
+  <script src="js/reveal.js" defer></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
 </body>
 </html>

@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Availability | Ironwoods RV Storage</title>
+  <meta name="description" content="View current RV and trailer storage availability at Ironwoods RV Storage." />
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- =====================================================
+     NAV / HEADER (MATCH HOME)
+===================================================== -->
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg bg-white border-bottom hv-navbar">
+    <div class="container">
+
+      <a class="navbar-brand hv-brand" href="index.html">
+        <span class="hv-logo" aria-label="Ironwoods RV Storage Logo"></span>
+
+        <span class="hv-brand-text">
+          <span class="hv-brand-name">Ironwoods RV Storage</span>
+          <span class="hv-brand-tagline">Secure RV & Trailer Storage</span>
+        </span>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="availability.html">Availability</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary px-4" href="#reserve">Reserve</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- =====================================================
+     PAGE HEADER
+===================================================== -->
+<header class="page-header">
+  <div class="container hv-container">
+    <div class="row g-3 align-items-end">
+      <div class="col-lg-8">
+        <h1 class="display-6 fw-bold mb-2">Availability</h1>
+        <p class="text-muted mb-0">
+          Browse current RV and trailer storage options. Availability updates frequently.
+        </p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- =====================================================
+     FILTERS + UNITS
+===================================================== -->
+<section class="section">
+  <div class="container hv-container">
+
+    <!-- Filters -->
+    <div class="av-card mb-4">
+      <div class="p-4">
+        <h2 class="h5 fw-bold mb-3">Filter availability</h2>
+
+        <form class="row g-3">
+          <div class="col-md-4">
+            <label class="form-label">Vehicle Length</label>
+            <select class="form-select">
+              <option>Any</option>
+              <option>Under 25 ft</option>
+              <option>25–35 ft</option>
+              <option>35–45 ft</option>
+              <option>Over 45 ft</option>
+            </select>
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label">Storage Type</label>
+            <select class="form-select">
+              <option>Any</option>
+              <option>Uncovered</option>
+              <option>Covered</option>
+              <option>Enclosed</option>
+            </select>
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label">Access</label>
+            <select class="form-select">
+              <option>Any</option>
+              <option>24/7 Access</option>
+              <option>Office Hours</option>
+            </select>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Units -->
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4">
+        <div class="unit-card">
+          <div class="unit-card-head">
+            <span class="badge bg-success-subtle text-success border">Available</span>
+            <span class="badge bg-light text-dark border">Uncovered</span>
+          </div>
+          <h3 class="h5 fw-bold mb-1">Up to 25 ft</h3>
+          <p class="text-muted mb-3">Ideal for smaller RVs, trailers, and boats.</p>
+          <ul class="list-unstyled small mb-3">
+            <li>• Wide lane access</li>
+            <li>• Gated entry</li>
+            <li>• Month-to-month</li>
+          </ul>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div>
+              <div class="small text-muted">Starting at</div>
+              <div class="h5 mb-0">$89<span class="small text-muted">/mo</span></div>
+            </div>
+            <a href="#reserve" class="btn btn-primary btn-sm">Request</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="unit-card">
+          <div class="unit-card-head">
+            <span class="badge bg-warning-subtle text-warning border">Limited</span>
+            <span class="badge bg-light text-dark border">Covered</span>
+          </div>
+          <h3 class="h5 fw-bold mb-1">25–35 ft</h3>
+          <p class="text-muted mb-3">Shaded storage for mid-size RVs.</p>
+          <ul class="list-unstyled small mb-3">
+            <li>• Covered canopy</li>
+            <li>• Camera monitoring</li>
+            <li>• Easy backing</li>
+          </ul>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div>
+              <div class="small text-muted">Starting at</div>
+              <div class="h5 mb-0">$149<span class="small text-muted">/mo</span></div>
+            </div>
+            <a href="#reserve" class="btn btn-primary btn-sm">Request</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="unit-card">
+          <div class="unit-card-head">
+            <span class="badge bg-danger-subtle text-danger border">Waitlist</span>
+            <span class="badge bg-light text-dark border">Enclosed</span>
+          </div>
+          <h3 class="h5 fw-bold mb-1">Enclosed (up to 40 ft)</h3>
+          <p class="text-muted mb-3">Maximum protection for premium rigs.</p>
+          <ul class="list-unstyled small mb-3">
+            <li>• Fully enclosed</li>
+            <li>• Enhanced security</li>
+            <li>• Limited availability</li>
+          </ul>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div>
+              <div class="small text-muted">Starting at</div>
+              <div class="h5 mb-0">$299<span class="small text-muted">/mo</span></div>
+            </div>
+            <a href="#reserve" class="btn btn-outline-primary btn-sm">Join Waitlist</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     RESERVATION
+===================================================== -->
+<section id="reserve" class="section section-alt">
+  <div class="container hv-container">
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <h2 class="fw-bold mb-2">Request a reservation</h2>
+        <p class="text-muted">
+          Submit your details and we’ll confirm availability shortly.
+        </p>
+
+        <div class="callout mt-4">
+          <ol class="mb-0 text-muted">
+            <li>We review your request</li>
+            <li>Confirm availability</li>
+            <li>Send move-in details</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="av-card">
+          <div class="p-4">
+            <form class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Full Name</label>
+                <input class="form-control" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Phone</label>
+                <input class="form-control" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" required>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-primary w-100">Send Request</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =====================================================
+     FOOTER (MATCH HOME)
+===================================================== -->
+<footer class="footer footer--pro">
+  <div class="container hv-container py-5">
+
+    <div class="row align-items-start">
+      <div class="col-lg-4">
+        <div class="footer-heading">Quick Links</div>
+        <ul class="footer-list">
+          <li><a class="footer-link" href="index.html">Home</a></li>
+          <li><a class="footer-link" href="availability.html">Availability</a></li>
+          <li><a class="footer-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-4 text-center footer-center">
+        <a href="index.html" class="footer-logo-link">
+          <div class="footer-logo"></div>
+        </a>
+        <div class="footer-name mt-2">Ironwoods RV Storage</div>
+        <div class="footer-sub mt-1">Secure RV & Trailer Storage</div>
+      </div>
+
+      <div class="col-lg-4 text-lg-end">
+        <div class="footer-heading">Contact</div>
+        <ul class="footer-list">
+          <li><a class="footer-link" href="tel:15550123456">(555) 012-3456</a></li>
+          <li><a class="footer-link" href="mailto:info@ironwoodsrvstorage.com">info@ironwoodsrvstorage.com</a></li>
+          <li><span class="footer-muted">Mon–Sat 9am–6pm</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="footer-divider my-4">
+
+    <div class="d-flex justify-content-center">
+      <div class="footer-muted">© <span id="year"></span> Ironwoods RV Storage</div>
+    </div>
+
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
