@@ -7,6 +7,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
+  <style>
+  /* Critical: hide availability grid before first paint */
+  .js-availability-grid { visibility: hidden; }
+  .js-availability-grid.is-ready { visibility: visible; }
+</style>
+
   <title>Availability | Ironwoods RV Storage</title>
   <meta name="description" content="View current RV and trailer storage availability at Ironwoods RV Storage.">
 
@@ -93,179 +99,182 @@
     </header>
 
     <!-- =====================================================
-         AVAILABLE STORAGE OPTIONS
-    ====================================================== -->
-    <section class="section">
-      <div class="container hv-container">
+     AVAILABLE STORAGE OPTIONS
+===================================================== -->
+<section class="section">
+  <div class="container hv-container">
 
-        <div class="row g-4 unit-grid reveal">
+    <div class="row g-4 unit-grid reveal js-availability-grid" style="visibility:hidden">
 
-          <!-- Up to 25 ft -->
-          <div class="col-md-6 col-lg-4">
-            <div class="unit-card">
-              <div class="unit-card-head">
-                <span class="badge bg-success-subtle text-success border">Available</span>
-                <span class="badge bg-light text-dark border">Uncovered</span>
-              </div>
-              <h3 class="h5 fw-bold mb-1">Up to 25 ft</h3>
-              <p class="text-muted mb-3">Ideal for small RVs, campers, and utility trailers.</p>
-              <ul class="list-unstyled small mb-3">
-                <li>• Wide desert lanes</li>
-                <li>• Easy backing</li>
-                <li>• Month-to-month</li>
-              </ul>
 
-              <div class="mt-auto d-flex justify-content-between align-items-center">
-                <div>
-                  <div class="small text-muted">Starting at</div>
-                  <div class="h5 mb-0">$89<span class="small text-muted">/mo</span></div>
-                </div>
-                <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="up-to-25">
-                  Request
-                </a>
-              </div>
-            </div>
+
+      <!-- Up to 25 ft -->
+      <div class="col-md-6 col-lg-4">
+        <div class="unit-card">
+          <div class="unit-card-head">
+            <span class="badge bg-success-subtle text-success border">Available</span>
+            <span class="badge bg-light text-dark border">Uncovered</span>
           </div>
+          <h3 class="h5 fw-bold mb-1">Up to 25 ft</h3>
+          <p class="text-muted mb-3">Ideal for small RVs, campers, and utility trailers.</p>
+          <ul class="list-unstyled small mb-3">
+            <li>• Wide desert lanes</li>
+            <li>• Easy backing</li>
+            <li>• Month-to-month</li>
+          </ul>
 
-          <!-- 25–35 ft -->
-          <div class="col-md-6 col-lg-4">
-            <div class="unit-card">
-              <div class="unit-card-head">
-                <span class="badge bg-success-subtle text-success border">Available</span>
-                <span class="badge bg-light text-dark border">Uncovered</span>
-              </div>
-              <h3 class="h5 fw-bold mb-1">25–35 ft</h3>
-              <p class="text-muted mb-3">Perfect for travel trailers and mid-size motorhomes.</p>
-              <ul class="list-unstyled small mb-3">
-                <li>• Extra-wide turns</li>
-                <li>• Clear sightlines</li>
-                <li>• Easy pull-in access</li>
-              </ul>
-
-              <div class="mt-auto d-flex justify-content-between align-items-center">
-                <div>
-                  <div class="small text-muted">Starting at</div>
-                  <div class="h5 mb-0">$129<span class="small text-muted">/mo</span></div>
-                </div>
-                <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="25-35">
-                  Request
-                </a>
-              </div>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div>
+              <div class="small text-muted">Starting at</div>
+              <div class="h5 mb-0">$89<span class="small text-muted">/mo</span></div>
             </div>
+            <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="up-to-25">
+              Request
+            </a>
           </div>
-
-          <!-- 35–45 ft -->
-          <div class="col-md-6 col-lg-4">
-            <div class="unit-card">
-              <div class="unit-card-head">
-                <span class="badge bg-warning-subtle text-warning border">Limited</span>
-                <span class="badge bg-light text-dark border">Uncovered</span>
-              </div>
-              <h3 class="h5 fw-bold mb-1">35–45 ft</h3>
-              <p class="text-muted mb-3">Designed for Class A motorhomes and large trailers.</p>
-              <ul class="list-unstyled small mb-3">
-                <li>• Pull-through layout</li>
-                <li>• Extra-wide spacing</li>
-                <li>• Easy maneuvering</li>
-              </ul>
-
-              <div class="mt-auto d-flex justify-content-between align-items-center">
-                <div>
-                  <div class="small text-muted">Starting at</div>
-                  <div class="h5 mb-0">$169<span class="small text-muted">/mo</span></div>
-                </div>
-                <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="35-45">
-                  Request
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 45+ ft -->
-          <div class="col-md-6 col-lg-4">
-            <div class="unit-card">
-              <div class="unit-card-head">
-                <span class="badge bg-warning-subtle text-warning border">Limited</span>
-                <span class="badge bg-light text-dark border">Uncovered</span>
-              </div>
-              <h3 class="h5 fw-bold mb-1">45+ ft</h3>
-              <p class="text-muted mb-3">Oversized motorhomes and long fifth wheels.</p>
-              <ul class="list-unstyled small mb-3">
-                <li>• Oversize lanes</li>
-                <li>• No tight turns</li>
-                <li>• Dedicated spacing</li>
-              </ul>
-
-              <div class="mt-auto d-flex justify-content-between align-items-center">
-                <div>
-                  <div class="small text-muted">Starting at</div>
-                  <div class="h5 mb-0">$199<span class="small text-muted">/mo</span></div>
-                </div>
-                <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="45-plus">
-                  Request
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Travel Trailers -->
-          <div class="col-md-6 col-lg-4">
-            <div class="unit-card">
-              <div class="unit-card-head">
-                <span class="badge bg-success-subtle text-success border">Available</span>
-                <span class="badge bg-light text-dark border">Uncovered</span>
-              </div>
-              <h3 class="h5 fw-bold mb-1">Travel Trailers</h3>
-              <p class="text-muted mb-3">Standard trailer storage with easy access.</p>
-              <ul class="list-unstyled small mb-3">
-                <li>• Level desert ground</li>
-                <li>• Clear spacing</li>
-                <li>• Month-to-month</li>
-              </ul>
-
-              <div class="mt-auto d-flex justify-content-between align-items-center">
-                <div>
-                  <div class="small text-muted">Starting at</div>
-                  <div class="h5 mb-0">$99<span class="small text-muted">/mo</span></div>
-                </div>
-                <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="25-35">
-                  Request
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Fleet Storage -->
-          <div class="col-md-6 col-lg-4">
-            <div class="unit-card">
-              <div class="unit-card-head">
-                <span class="badge bg-warning-subtle text-warning border">Limited</span>
-                <span class="badge bg-light text-dark border">Fleet</span>
-              </div>
-              <h3 class="h5 fw-bold mb-1">Fleet Storage</h3>
-              <p class="text-muted mb-3">Multiple vehicles for businesses and contractors.</p>
-              <ul class="list-unstyled small mb-3">
-                <li>• Volume-friendly layout</li>
-                <li>• Dedicated areas</li>
-                <li>• Simple billing</li>
-              </ul>
-
-              <div class="mt-auto d-flex justify-content-between align-items-center">
-                <div>
-                  <div class="small text-muted">Starting at</div>
-                  <div class="h5 mb-0">$69<span class="small text-muted">/spot</span></div>
-                </div>
-                <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="25-35">
-                  Request
-                </a>
-              </div>
-            </div>
-          </div>
-
         </div>
-
       </div>
-    </section>
+
+      <!-- 25–35 ft -->
+      <div class="col-md-6 col-lg-4">
+        <div class="unit-card">
+          <div class="unit-card-head">
+            <span class="badge bg-success-subtle text-success border">Available</span>
+            <span class="badge bg-light text-dark border">Uncovered</span>
+          </div>
+          <h3 class="h5 fw-bold mb-1">25–35 ft</h3>
+          <p class="text-muted mb-3">Perfect for travel trailers and mid-size motorhomes.</p>
+          <ul class="list-unstyled small mb-3">
+            <li>• Extra-wide turns</li>
+            <li>• Clear sightlines</li>
+            <li>• Easy pull-in access</li>
+          </ul>
+
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div>
+              <div class="small text-muted">Starting at</div>
+              <div class="h5 mb-0">$129<span class="small text-muted">/mo</span></div>
+            </div>
+            <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="25-35">
+              Request
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 35–45 ft -->
+      <div class="col-md-6 col-lg-4">
+        <div class="unit-card">
+          <div class="unit-card-head">
+            <span class="badge bg-warning-subtle text-warning border">Limited</span>
+            <span class="badge bg-light text-dark border">Uncovered</span>
+          </div>
+          <h3 class="h5 fw-bold mb-1">35–45 ft</h3>
+          <p class="text-muted mb-3">Designed for Class A motorhomes and large trailers.</p>
+          <ul class="list-unstyled small mb-3">
+            <li>• Pull-through layout</li>
+            <li>• Extra-wide spacing</li>
+            <li>• Easy maneuvering</li>
+          </ul>
+
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div>
+              <div class="small text-muted">Starting at</div>
+              <div class="h5 mb-0">$169<span class="small text-muted">/mo</span></div>
+            </div>
+            <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="35-45">
+              Request
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 45+ ft -->
+      <div class="col-md-6 col-lg-4">
+        <div class="unit-card">
+          <div class="unit-card-head">
+            <span class="badge bg-warning-subtle text-warning border">Limited</span>
+            <span class="badge bg-light text-dark border">Uncovered</span>
+          </div>
+          <h3 class="h5 fw-bold mb-1">45+ ft</h3>
+          <p class="text-muted mb-3">Oversized motorhomes and long fifth wheels.</p>
+          <ul class="list-unstyled small mb-3">
+            <li>• Oversize lanes</li>
+            <li>• No tight turns</li>
+            <li>• Dedicated spacing</li>
+          </ul>
+
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div>
+              <div class="small text-muted">Starting at</div>
+              <div class="h5 mb-0">$199<span class="small text-muted">/mo</span></div>
+            </div>
+            <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="45-plus">
+              Request
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Travel Trailers -->
+      <div class="col-md-6 col-lg-4">
+        <div class="unit-card">
+          <div class="unit-card-head">
+            <span class="badge bg-success-subtle text-success border">Available</span>
+            <span class="badge bg-light text-dark border">Uncovered</span>
+          </div>
+          <h3 class="h5 fw-bold mb-1">Travel Trailers</h3>
+          <p class="text-muted mb-3">Standard trailer storage with easy access.</p>
+          <ul class="list-unstyled small mb-3">
+            <li>• Level desert ground</li>
+            <li>• Clear spacing</li>
+            <li>• Month-to-month</li>
+          </ul>
+
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div>
+              <div class="small text-muted">Starting at</div>
+              <div class="h5 mb-0">$99<span class="small text-muted">/mo</span></div>
+            </div>
+            <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="travel-trailers">
+              Request
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fleet Storage -->
+      <div class="col-md-6 col-lg-4">
+        <div class="unit-card">
+          <div class="unit-card-head">
+            <span class="badge bg-warning-subtle text-warning border">Limited</span>
+            <span class="badge bg-light text-dark border">Fleet</span>
+          </div>
+          <h3 class="h5 fw-bold mb-1">Fleet Storage</h3>
+          <p class="text-muted mb-3">Multiple vehicles for businesses and contractors.</p>
+          <ul class="list-unstyled small mb-3">
+            <li>• Volume-friendly layout</li>
+            <li>• Dedicated areas</li>
+            <li>• Simple billing</li>
+          </ul>
+
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div>
+              <div class="small text-muted">Starting at</div>
+              <div class="h5 mb-0">$69<span class="small text-muted">/spot</span></div>
+            </div>
+            <a href="#reserve" class="btn btn-primary btn-sm js-request" data-length="fleet">
+              Request
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
 
     <!-- =====================================================
          REQUEST A SPOT
