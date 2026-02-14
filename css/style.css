@@ -1,11 +1,7 @@
 /* =====================================================
-   Ironwoods RV Storage — style.css (organized + cleaned)
-   - Removed duplicate / conflicting blocks
-   - FIXED: invalid "padding-left: 10" -> "10px"
-   - FIXED: removed iOS "position: fixed" header line (jitter cause)
-   - FIXED: removed orphan nav rules that were outside @media braces
-   - Consolidated mobile nav rules so only ONE version applies
+   Ironwoods RV Storage — style.css
 ===================================================== */
+
 
 /* =====================================================
    TOKENS / THEME
@@ -46,7 +42,9 @@ img {
   display: block;
 }
 
-/* Anchor offsets for sticky header */
+/* =====================================================
+   ANCHOR OFFSETS (STICKY HEADER)
+===================================================== */
 #reserve,
 #about {
   scroll-margin-top: 100px;
@@ -70,13 +68,17 @@ img {
   border-bottom: var(--border-w) solid var(--brand-border);
 }
 
-/* Desktop spacing */
+/* =====================================================
+   HEADER CONTAINER SPACING (DESKTOP)
+===================================================== */
 .site-header .container {
   padding-left: 80px;
   padding-right: 80px;
 }
 
-/* Optional: extra-wide navbar container */
+/* =====================================================
+   NAVBAR CONTAINER (EXTRA-WIDE OPTION)
+===================================================== */
 .site-header .navbar .container {
   max-width: none;
   width: 100%;
@@ -84,7 +86,9 @@ img {
   padding-right: 180px;
 }
 
-/* Brand */
+/* =====================================================
+   BRAND / LOGO
+===================================================== */
 .hv-brand {
   position: relative;
   display: inline-flex;
@@ -119,7 +123,9 @@ img {
   color: var(--brand-muted);
 }
 
-/* Nav links + underline animation */
+/* =====================================================
+   NAV LINKS + UNDERLINE ANIMATION
+===================================================== */
 .hv-navbar .nav-link {
   font-weight: 600;
   position: relative;
@@ -143,7 +149,7 @@ img {
 }
 
 /* =====================================================
-   LAYOUT CONTAINER
+   LAYOUT CONTAINER (DESKTOP)
 ===================================================== */
 @media (min-width: 992px) {
   .hv-container {
@@ -178,7 +184,9 @@ img {
   color: var(--brand-muted);
 }
 
-/* Hero appear (stagger) */
+/* =====================================================
+   HERO ANIMATION (STAGGER)
+===================================================== */
 .hero-animate > * {
   opacity: 0;
   transform: translateY(14px);
@@ -196,7 +204,9 @@ img {
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* Desktop hero spacing */
+/* =====================================================
+   HERO SPACING (DESKTOP)
+===================================================== */
 section.hero.hero-shell {
   padding-top: 140px !important;
   padding-bottom: 100px !important;
@@ -453,7 +463,7 @@ footer.footer--pro { margin-top: 80px; }
 .cta--clean.reveal.is-visible { transition-duration: 800ms; }
 
 /* =====================================================
-   AVAILABILITY PAGE
+   AVAILABILITY PAGE (STRUCTURE)
 ===================================================== */
 .page-header {
   padding: 48px 0 24px 0;
@@ -495,6 +505,9 @@ footer.footer--pro { margin-top: 80px; }
   line-height: 28px;
 }
 
+/* =====================================================
+   AVAILABILITY CARDS / UNITS
+===================================================== */
 .av-card {
   background: #ffffff;
   border: var(--border-w) solid var(--brand-border);
@@ -539,7 +552,9 @@ footer.footer--pro { margin-top: 80px; }
   padding: 18px;
 }
 
-/* Availability reveal behavior */
+/* =====================================================
+   AVAILABILITY REVEAL / LOAD BEHAVIOR
+===================================================== */
 html.js .page-header.reveal {
   opacity: 0;
   transform: translateY(14px);
@@ -710,8 +725,7 @@ section#reserve.section.request-spot {
 }
 
 /* =====================================================
-   MOBILE REVAMP (UNDER 992px)
-   - unified nav drawer rules (single source of truth)
+   MOBILE REVAMP (UNDER 992px) — PAGE LAYOUT + INPUTS
 ===================================================== */
 @media (max-width: 991.98px) {
 
@@ -809,9 +823,6 @@ section#reserve.section.request-spot {
 
   /* -------------------------
      MOBILE NAV DRAWER (RIGHT)
-     - stable viewport units
-     - centered links
-     - reserve button 80% centered
   ------------------------- */
   .navbar-collapse {
     position: fixed;
@@ -1012,9 +1023,6 @@ section#reserve.section.request-spot {
 
 /* =====================================================
    FOOTER — MOBILE REMAKE (CSS ONLY)
-   Layout:
-   [ Brand / Logo ] (full width)
-   [ Quick Links ] [ Contact ] (two columns)
 ===================================================== */
 @media (max-width: 991.98px) {
   footer.footer--pro .container {
@@ -1084,7 +1092,9 @@ section#reserve.section.request-spot {
   }
 }
 
-/* Extra-small phones: stack links + contact */
+/* =====================================================
+   FOOTER — EXTRA SMALL PHONES (STACK LINKS/CONTACT)
+===================================================== */
 @media (max-width: 420px) {
   footer.footer--pro .row.align-items-start {
     grid-template-columns: 1fr;
@@ -1102,12 +1112,16 @@ section#reserve.section.request-spot {
   }
 }
 
-/* Fix quick-links nudge on 400px+ phones */
+/* =====================================================
+   FOOTER — QUICK LINKS NUDGE (400px+)
+===================================================== */
 @media (min-width: 400px) and (max-width: 991.98px) {
   footer.footer--pro .col-lg-4:first-child { padding-left: 10px !important; }
 }
 
-/* Fix contact alignment around ~800px */
+/* =====================================================
+   FOOTER — CONTACT ALIGNMENT (~800px)
+===================================================== */
 @media (min-width: 768px) and (max-width: 991.98px) {
   footer.footer--pro .col-lg-4.text-lg-end,
   footer.footer--pro .col-lg-4.text-lg-end .footer-list {
@@ -1117,7 +1131,6 @@ section#reserve.section.request-spot {
 
 /* =====================================================
    iOS SAFARI — STOP NAV JITTER (ONLY ONCE)
-   NOTE: removed the fixed-header override completely
 ===================================================== */
 @supports (-webkit-touch-callout: none) {
   .site-header {
@@ -1137,9 +1150,9 @@ section#reserve.section.request-spot {
 
   body { padding-top: 0 !important; }
 }
+
 /* =====================================================
-   STOP iOS NAV JITTER — MOBILE ONLY (NO STICKY, BUT KEEP ON TOP)
-   Fixes: hamburger behind content / not clickable
+   iOS MOBILE ONLY — NO STICKY (KEEP ON TOP)
 ===================================================== */
 @media (max-width: 991.98px) {
   .site-header {
@@ -1154,54 +1167,48 @@ section#reserve.section.request-spot {
 ===================================================== */
 @media (max-width: 991.98px) {
 
-  /* Keep the dropdown compact */
   #mainNav {
-    max-height: none;          /* don’t force screen height */
-    padding-bottom: 12px;     /* tighten bottom spacing */
+    max-height: none;
+    padding-bottom: 12px;
   }
 
-  /* Reduce extra spacing on the last item */
   .hv-navbar .navbar-nav {
     padding-bottom: 8px;
   }
 
-  /* Ensure Reserve button doesn’t push menu down */
   .hv-navbar .navbar-nav .nav-item:last-child {
     margin-bottom: 0;
   }
 }
+
 /* =====================================================
    MOBILE NAV — END MENU AT RESERVE BUTTON
 ===================================================== */
 @media (max-width: 991.98px) {
 
-  /* Let the collapse size itself to content */
   #mainNav {
     padding-bottom: 0 !important;
   }
 
-  /* Remove extra spacing Bootstrap adds */
   .hv-navbar .navbar-nav {
     padding-bottom: 0 !important;
     margin-bottom: 0 !important;
   }
 
-  /* Ensure last item (Reserve) has no extra space */
   .hv-navbar .navbar-nav .nav-item:last-child {
     margin-bottom: 0 !important;
   }
 
-  /* Reserve button spacing stays intentional */
   .hv-navbar .navbar-nav .nav-item.ms-lg-2 .btn {
     margin-bottom: 0 !important;
   }
 }
+
 /* =====================================================
    MOBILE NAV — COMPACT DROPDOWN BOX (NOT FULL PAGE)
 ===================================================== */
 @media (max-width: 991.98px) {
 
-  /* Take menu out of document flow */
   #mainNav {
     position: absolute !important;
     top: 100%;
@@ -1223,16 +1230,12 @@ section#reserve.section.request-spot {
 
     z-index: 1050;
     padding-bottom: 24px;
-
   }
 
-  /* Ensure it ONLY shows when open */
   #mainNav.collapse:not(.show) {
     display: none !important;
-    
   }
 
-  /* Stack items cleanly */
   .hv-navbar .navbar-nav {
     margin: 0;
     padding: 0;
@@ -1244,7 +1247,6 @@ section#reserve.section.request-spot {
     text-align: center;
   }
 
-  /* Reserve button — last item, menu ends here */
   .hv-navbar .navbar-nav .nav-item.ms-lg-2 .btn {
     width: 100%;
     margin-top: 6px;
@@ -1252,29 +1254,27 @@ section#reserve.section.request-spot {
     border-radius: 12px;
   }
 }
+
 /* =====================================================
    MOBILE NAV — SPACE UNDER RESERVE (FORCE)
 ===================================================== */
 @media (max-width: 991.98px) {
   #mainNav {
-    padding-bottom: 22px !important;   /* space inside the box */
+    padding-bottom: 22px !important;
   }
 
   .hv-navbar .navbar-nav .nav-item.ms-lg-2 .btn {
-    margin-bottom: 10px !important;    /* space under the button */
+    margin-bottom: 10px !important;
   }
 }
 
 /* =====================================================
    MOBILE NAV — COMPACT DROPDOWN BOX (SMOOTH, NO STUCK ANIMATION)
-   Replace your current mobile #mainNav blocks with this
 ===================================================== */
 @media (max-width: 991.98px) {
 
-  /* Needed so absolute menu anchors correctly */
   .hv-navbar { position: relative; }
 
-  /* Base (closed) state — keep it “present” for Bootstrap animation */
   #mainNav {
     position: absolute !important;
     top: 100%;
@@ -1289,32 +1289,27 @@ section#reserve.section.request-spot {
     box-shadow: 0 20px 40px rgba(0,0,0,0.12);
 
     margin-top: 10px;
-    padding: 12px 12px 22px;  /* includes bottom space */
+    padding: 12px 12px 22px;
     z-index: 1050;
 
-    /* Visual hide (instead of display:none) */
     opacity: 0;
     transform: translateY(-6px);
     pointer-events: none;
 
-    /* Smooth */
     transition: opacity 160ms ease, transform 160ms ease;
   }
 
-  /* Open state */
   #mainNav.show {
     opacity: 1;
     transform: translateY(0);
     pointer-events: auto;
   }
 
-  /* Bootstrap transition state — prevent "stuck" height animation */
   #mainNav.collapsing {
     height: auto !important;
     transition: none !important;
   }
 
-  /* Menu layout */
   #mainNav .navbar-nav {
     margin: 0;
     padding: 0;
@@ -1326,22 +1321,12 @@ section#reserve.section.request-spot {
     text-align: center;
   }
 
-  /* Reserve button */
   #mainNav .nav-item.ms-lg-2 .btn {
     width: 100%;
     margin-top: 6px;
-    margin-bottom: 10px; /* space under Reserve */
+    margin-bottom: 10px;
     padding: 12px 0;
     border-radius: 12px;
   }
-}
-/* Hide availability grid BEFORE JS runs (prevents flicker) */
-.js-availability-grid.is-loading {
-  visibility: hidden;
-}
-
-/* Reveal once loaded */
-.js-availability-grid {
-  visibility: visible;
 }
 

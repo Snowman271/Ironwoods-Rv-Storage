@@ -7,7 +7,7 @@ document.documentElement.classList.add("js");
   document.documentElement.style.scrollBehavior = "auto";
   document.body.style.scrollBehavior = "auto";
 
-  // OPTIONAL: smooth scroll only for in-page anchor clicks (not refresh)
+  // Smooth scroll only for in-page anchor clicks (not refresh)
   document.addEventListener("click", function (e) {
     const link = e.target.closest('a[href^="#"]');
     if (!link) return;
@@ -19,7 +19,7 @@ document.documentElement.classList.add("js");
     e.preventDefault();
     target.scrollIntoView({ behavior: "smooth", block: "start" });
 
-    // keep URL hash updated
+    // Keep URL hash updated
     history.pushState(null, "", id);
   });
 
